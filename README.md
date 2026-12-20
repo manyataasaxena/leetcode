@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/manyataasaxena/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0174-dungeon-game](https://github.com/manyataasaxena/leetcode/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/manyataasaxena/leetcode/tree/master/0189-rotate-array) |
+| [0213-house-robber-ii](https://github.com/manyataasaxena/leetcode/tree/master/0213-house-robber-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/manyataasaxena/leetcode/tree/master/3524-find-x-value-of-array-i) |
 ## Binary Search
 |  |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0132-palindrome-partitioning-ii](https://github.com/manyataasaxena/leetcode/tree/master/0132-palindrome-partitioning-ii) |
 | [0152-maximum-product-subarray](https://github.com/manyataasaxena/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/manyataasaxena/leetcode/tree/master/0174-dungeon-game) |
+| [0213-house-robber-ii](https://github.com/manyataasaxena/leetcode/tree/master/0213-house-robber-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/manyataasaxena/leetcode/tree/master/3524-find-x-value-of-array-i) |
 ## Manacher
 |  |
