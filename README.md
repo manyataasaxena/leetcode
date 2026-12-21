@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/manyataasaxena/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0187-repeated-dna-sequences](https://github.com/manyataasaxena/leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/manyataasaxena/leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/manyataasaxena/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Sliding Window
 |  |
 | ------- |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/manyataasaxena/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/manyataasaxena/leetcode/tree/master/0174-dungeon-game) |
 | [0213-house-robber-ii](https://github.com/manyataasaxena/leetcode/tree/master/0213-house-robber-ii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/manyataasaxena/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3524-find-x-value-of-array-i](https://github.com/manyataasaxena/leetcode/tree/master/3524-find-x-value-of-array-i) |
 ## Manacher
 |  |
