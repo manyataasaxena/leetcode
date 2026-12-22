@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/manyataasaxena/leetcode/tree/master/0149-max-points-on-a-line) |
 | [0166-fraction-to-recurring-decimal](https://github.com/manyataasaxena/leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/manyataasaxena/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manyataasaxena/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/manyataasaxena/leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/manyataasaxena/leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/manyataasaxena/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manyataasaxena/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/manyataasaxena/leetcode/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/manyataasaxena/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/manyataasaxena/leetcode/tree/master/0134-gas-station) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manyataasaxena/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Trie
 |  |
 | ------- |
@@ -289,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/manyataasaxena/leetcode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/manyataasaxena/leetcode/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/manyataasaxena/leetcode/tree/master/0164-maximum-gap) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manyataasaxena/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Backtracking
 |  |
 | ------- |
@@ -647,4 +651,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/manyataasaxena/leetcode/tree/master/0210-course-schedule-ii) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manyataasaxena/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
