@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0166-fraction-to-recurring-decimal](https://github.com/manyataasaxena/leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/manyataasaxena/leetcode/tree/master/0187-repeated-dna-sequences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manyataasaxena/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/manyataasaxena/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/manyataasaxena/leetcode/tree/master/0189-rotate-array) |
 | [0213-house-robber-ii](https://github.com/manyataasaxena/leetcode/tree/master/0213-house-robber-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/manyataasaxena/leetcode/tree/master/3524-find-x-value-of-array-i) |
+| [3842-toggle-light-bulbs](https://github.com/manyataasaxena/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -294,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/manyataasaxena/leetcode/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/manyataasaxena/leetcode/tree/master/0164-maximum-gap) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manyataasaxena/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/manyataasaxena/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -437,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/manyataasaxena/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/manyataasaxena/leetcode/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/manyataasaxena/leetcode/tree/master/0068-text-justification) |
+| [3842-toggle-light-bulbs](https://github.com/manyataasaxena/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
 |  |
 | ------- |
