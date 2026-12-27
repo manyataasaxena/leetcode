@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0211-design-add-and-search-words-data-structure](https://github.com/manyataasaxena/leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/manyataasaxena/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manyataasaxena/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/manyataasaxena/leetcode/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/manyataasaxena/leetcode/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/manyataasaxena/leetcode/tree/master/0319-bulb-switcher) |
 | [3524-find-x-value-of-array-i](https://github.com/manyataasaxena/leetcode/tree/master/3524-find-x-value-of-array-i) |
+| [3894-traffic-signal-color](https://github.com/manyataasaxena/leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -441,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/manyataasaxena/leetcode/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/manyataasaxena/leetcode/tree/master/0068-text-justification) |
 | [3842-toggle-light-bulbs](https://github.com/manyataasaxena/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/manyataasaxena/leetcode/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
