@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/manyataasaxena/leetcode/tree/master/0189-rotate-array) |
 | [0213-house-robber-ii](https://github.com/manyataasaxena/leetcode/tree/master/0213-house-robber-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/manyataasaxena/leetcode/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/manyataasaxena/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/manyataasaxena/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/manyataasaxena/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/manyataasaxena/leetcode/tree/master/0213-house-robber-ii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/manyataasaxena/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3524-find-x-value-of-array-i](https://github.com/manyataasaxena/leetcode/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/manyataasaxena/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Manacher
 |  |
 | ------- |
@@ -463,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/manyataasaxena/leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0190-reverse-bits](https://github.com/manyataasaxena/leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/manyataasaxena/leetcode/tree/master/0191-number-of-1-bits) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/manyataasaxena/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Newton's Method
 |  |
 | ------- |
@@ -604,6 +607,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/manyataasaxena/leetcode/tree/master/0133-clone-graph) |
 | [0210-course-schedule-ii](https://github.com/manyataasaxena/leetcode/tree/master/0210-course-schedule-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/manyataasaxena/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -660,6 +664,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/manyataasaxena/leetcode/tree/master/0210-course-schedule-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/manyataasaxena/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Counting
 |  |
 | ------- |
@@ -672,4 +677,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/manyataasaxena/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/manyataasaxena/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
