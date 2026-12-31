@@ -607,6 +607,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/manyataasaxena/leetcode/tree/master/0133-clone-graph) |
 | [0210-course-schedule-ii](https://github.com/manyataasaxena/leetcode/tree/master/0210-course-schedule-ii) |
+| [1791-find-center-of-star-graph](https://github.com/manyataasaxena/leetcode/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/manyataasaxena/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Floyd's Cycle Finding Algorithm
 |  |
