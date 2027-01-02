@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/manyataasaxena/leetcode/tree/master/0149-max-points-on-a-line) |
 | [0166-fraction-to-recurring-decimal](https://github.com/manyataasaxena/leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/manyataasaxena/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [1796-second-largest-digit-in-a-string](https://github.com/manyataasaxena/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manyataasaxena/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/manyataasaxena/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/manyataasaxena/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0187-repeated-dna-sequences](https://github.com/manyataasaxena/leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/manyataasaxena/leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
+| [1796-second-largest-digit-in-a-string](https://github.com/manyataasaxena/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/manyataasaxena/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manyataasaxena/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/manyataasaxena/leetcode/tree/master/3894-traffic-signal-color) |
